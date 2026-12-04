@@ -6,228 +6,287 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Accent tháng 12/2026 – hiện trạng và giải pháp</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-/* ===== Giao diện 2 – điều hành (Kien truc agent/giao-dien-2-dieu-hanh/QUY_CHUAN.md). Chép nguyên khối này sang trang mới. ===== */
+/* ===== Giao diện 2 – điều hành (Kien truc agent/giao-dien-2-dieu-hanh/QUY_CHUAN.md) ===== */
 :root {
   --bg: #f4f5f8; --card: #ffffff; --border: #e6e8ee; --line: #eef0f4; --head: #f7f8fa;
   --text: #1f2329; --muted: #6b7280; --hint: #9aa1ad;
   --accent: #3b5bdb; --accent-hover: #324fc4; --accent-soft: #eef2ff; --accent-line: #d6defa; --accent-nhat: #c5cff5;
+  --hero: #1f2f7a;
+  --doi-thu: #c3c8d2;
   --red: #c62828; --red-bg: #fdecec; --amber: #a35f00; --amber-bg: #fff4e0; --green: #2e7d32; --green-bg: #e8f5e9;
-  --nt: #4a90d9; --pr: #d4ac0d; --py: #82c9a0; --dl: #d4693a; --bl: #7e5ea8; --dn: #f1948a;
   --radius: 8px; --radius-sm: 6px; --shadow: 0 1px 2px rgba(16,24,40,.04);
 }
 * { box-sizing: border-box; }
 body { margin: 0; background: var(--bg); color: var(--text); font: 400 13px/1.5 Inter, system-ui, sans-serif; letter-spacing: -0.01em; -webkit-font-smoothing: antialiased; }
-.so, td.r, .kpi .so { font-variant-numeric: tabular-nums; }
-.topbar { background: var(--accent); color: #fff; }
-.topbar-in { max-width: 1280px; margin: 0 auto; height: 52px; padding: 0 20px; display: flex; align-items: center; font-size: 17px; font-weight: 500; }
-.wrap { max-width: 1280px; margin: 0 auto; padding: 12px 20px 40px; display: grid; gap: 16px; }
+/* Đầu trang nổi bật */
+.hero { background: var(--hero); color: #fff; }
+.hero-in { max-width: 1280px; margin: 0 auto; padding: 28px 20px 30px; }
+.hero .nhom { font-size: 12px; color: rgba(255,255,255,.7); }
+.hero h1 { margin: 6px 0 6px; font-size: 28px; line-height: 1.25; font-weight: 600; letter-spacing: -0.02em; max-width: 940px; }
+.hero .dan { font-size: 14px; color: rgba(255,255,255,.82); max-width: 860px; margin: 0; }
+.hero-so { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; margin-top: 22px; }
+.hero-so > div { background: rgba(255,255,255,.08); border: 1px solid rgba(255,255,255,.14); border-radius: var(--radius); padding: 14px 16px; }
+.hero-so .gt { font-size: 32px; font-weight: 600; line-height: 1.15; font-variant-numeric: tabular-nums; letter-spacing: -0.02em; }
+.hero-so .gt small { font-size: 15px; font-weight: 500; margin-left: 3px; }
+.hero-so .nh { font-size: 12px; color: rgba(255,255,255,.75); margin-top: 4px; }
+.hero-so .canh { color: #ffb4a8; } .hero-so .tot { color: #a8e6b4; }
+.wrap { max-width: 1280px; margin: 0 auto; padding: 20px 20px 40px; display: grid; gap: 16px; }
 .pham-vi { color: var(--muted); font-size: 12px; margin: 0; }
 /* Khối */
-.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 16px 20px; min-width: 0; }
-.card-title { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 16px; font-weight: 500; margin: 0 0 12px; }
-.card p { margin: 0 0 8px; } .card p:last-child { margin-bottom: 0; }
-.chu-thich { color: var(--muted); font-size: 12px; margin-top: 10px !important; }
-/* Lưới */
+.card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 18px 20px; min-width: 0; }
+.card-title { display: flex; justify-content: space-between; align-items: baseline; gap: 8px; font-size: 16px; font-weight: 500; margin: 0 0 4px; }
+.ket-luan { font-size: 14px; margin: 0 0 14px; }
+.ket-luan b { font-weight: 600; color: var(--accent); }
+.chu-thich { color: var(--muted); font-size: 12px; margin: 12px 0 0; }
 .luoi-62 { display: grid; grid-template-columns: 62fr 38fr; gap: 16px; }
-.luoi-23 { display: grid; grid-template-columns: 2fr 3fr; gap: 16px; }
-.luoi-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; }
-/* KPI */
-.kpis { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
-.kpi { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 16px; }
-.kpi .nhan { color: var(--muted); font-size: 12px; }
-.kpi .so { font-size: 26px; font-weight: 500; line-height: 1.3; margin: 2px 0; }
-.kpi .so.do { color: var(--red); } .kpi .so.cam { color: var(--amber); }
-.kpi .phu { color: var(--muted); font-size: 12px; }
-.kpi[data-mo] { cursor: pointer; } .kpi[data-mo]:hover { border-color: var(--accent); }
-.tang { color: var(--green); } .giam { color: var(--red); } .bang-nhau { color: var(--muted); }
-/* Nhận định: khối nền màu nhấn duy nhất trên màn hình */
-.nhan-dinh { background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: var(--radius); padding: 16px 20px; line-height: 1.7; }
-.nhan-dinh .card-title { margin-bottom: 8px; }
-.nhan-dinh p { margin: 0 0 8px; } .nhan-dinh p:last-child { margin-bottom: 0; }
-/* Nhãn */
+.luoi-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
 .tag { display: inline-block; padding: 2px 8px; border-radius: 4px; font-size: 12px; font-weight: 400; background: #f2f3f5; color: #4b5563; white-space: nowrap; }
-.tag.do { background: var(--red-bg); color: var(--red); } .tag.cam { background: var(--amber-bg); color: var(--amber); } .tag.xanh { background: var(--green-bg); color: var(--green); }
+/* Thanh ngang: xếp hạng, so sánh. Ta = màu nhấn, đối thủ = xám */
+.tn { display: grid; grid-template-columns: 124px minmax(0, 1fr) 92px; gap: 10px; align-items: center; padding: 5px 0; }
+.tn .ten { white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.tn .ten small { display: block; color: var(--muted); font-size: 12px; font-weight: 400; }
+.tn .ray { height: 22px; background: var(--head); border-radius: 4px; overflow: hidden; }
+.tn .thanh { height: 100%; background: var(--doi-thu); border-radius: 4px; }
+.tn .gt { text-align: right; font-variant-numeric: tabular-nums; }
+.tn .gt small { color: var(--muted); font-size: 12px; margin-left: 4px; font-weight: 400; }
+.tn.ta .ten, .tn.ta .gt { font-weight: 600; color: var(--accent); }
+.tn.ta .thanh { background: var(--accent); }
+.tn.cu .thanh { background: var(--accent-nhat); }
+.nhom-tn { padding: 10px 0 6px; border-top: 1px solid var(--line); }
+.nhom-tn:first-of-type { border-top: 0; padding-top: 0; }
+.nhom-tn .nn { font-size: 12px; color: var(--muted); margin-bottom: 4px; }
+/* Biểu đồ cột */
+.bd-cot { display: flex; align-items: flex-end; gap: 6px; height: 170px; border-bottom: 1px solid var(--border); }
+.bd-cot .c { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
+.bd-cot .v { font-size: 11px; color: var(--muted); margin-bottom: 2px; font-variant-numeric: tabular-nums; white-space: nowrap; }
+.bd-cot .cot { width: 100%; max-width: 34px; background: var(--accent-nhat); border-radius: 3px 3px 0 0; }
+.bd-cot .c.dam .cot { background: var(--accent); } .bd-cot .c.dam .v { color: var(--accent); font-weight: 600; font-size: 13px; }
+.bd-cot .c.xau .cot { background: #e57373; } .bd-cot .c.xau .v { color: var(--red); }
+.bd-cot.dac .cot { background: var(--accent); }
+.bd-truc { display: flex; gap: 6px; } .bd-truc span { flex: 1; text-align: center; font-size: 11px; color: var(--muted); padding-top: 4px; }
+.chu-giai { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; font-size: 12px; color: var(--muted); }
+.chu-giai i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+.o-so { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; margin-top: 14px; }
+.o-so > div { background: var(--head); border-radius: var(--radius-sm); padding: 10px 12px; }
+.o-so .gt { font-size: 20px; font-weight: 500; font-variant-numeric: tabular-nums; line-height: 1.2; }
+.o-so .nh { font-size: 12px; color: var(--muted); }
+/* Chỉ tiêu và tồn: mỗi ô một xe */
+.ct { display: grid; grid-template-columns: 112px minmax(0, 1fr) 60px; gap: 10px; align-items: center; padding: 8px 0; border-top: 1px solid var(--line); }
+.ct:first-of-type { border-top: 0; }
+.ct .ray { display: grid; grid-template-columns: repeat(5, 1fr); gap: 4px; height: 24px; }
+.ct .o { border-radius: 4px; }
+.ct .o.ton { background: var(--accent); }
+.ct .o.thieu { background: var(--red-bg); border: 1px dashed #e08b8b; }
+.ct .gt { text-align: right; font-variant-numeric: tabular-nums; }
 /* Bảng */
 .bang-cuon { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; }
 th { background: var(--head); font-size: 12px; font-weight: 500; text-align: left; padding: 9px 12px; border-bottom: 1px solid var(--border); white-space: nowrap; }
 td { padding: 9px 12px; border-bottom: 1px solid var(--line); vertical-align: top; }
 tr:hover td { background: var(--head); }
-th.r, td.r { text-align: right; }
+th.r, td.r { text-align: right; font-variant-numeric: tabular-nums; }
 th.stt, td.stt { width: 40px; text-align: right; color: var(--muted); font-size: 12px; }
-tr.tong td { font-weight: 500; } tr.chu-y td { background: var(--accent-soft); }
-.dash { color: var(--hint); }
-/* Biểu đồ cột (HTML) */
-.bd-cot { display: flex; align-items: flex-end; gap: 8px; height: 180px; border-bottom: 1px solid var(--border); }
-.bd-cot .c { flex: 1; height: 100%; display: flex; flex-direction: column; justify-content: flex-end; align-items: center; }
-.bd-cot .v { font-size: 11px; color: var(--muted); margin-bottom: 2px; font-variant-numeric: tabular-nums; }
-.bd-cot .chong { width: 100%; max-width: 36px; display: flex; flex-direction: column-reverse; border-radius: 3px 3px 0 0; overflow: hidden; }
-.bd-cot .chong i { display: block; }
-.bd-cot .c.do-dang .chong { opacity: .45; }
-.bd-truc { display: flex; gap: 8px; } .bd-truc span { flex: 1; text-align: center; font-size: 11px; color: var(--muted); padding-top: 4px; }
-.chu-giai { display: flex; flex-wrap: wrap; gap: 6px 16px; margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
-.chu-giai i { display: inline-block; width: 10px; height: 10px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
-/* Lưới kỳ × chi nhánh */
-.luoi-o { display: grid; gap: 1px; background: var(--border); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; font-variant-numeric: tabular-nums; }
-.luoi-o > div { background: var(--card); padding: 7px 8px; text-align: center; }
-.luoi-o > .dau { background: var(--head); font-size: 12px; font-weight: 500; }
-.luoi-o > .ky { background: var(--head); font-size: 12px; color: var(--muted); text-align: left; }
-.luoi-o > .khong { color: var(--muted); }
-.luoi-o > .cao { background: var(--green-bg); color: var(--green); } .luoi-o > .thap { background: var(--red-bg); color: var(--red); }
-/* Tiến độ chỉ tiêu */
-.td { display: grid; grid-template-columns: 96px minmax(0, 1fr) 120px; gap: 10px; align-items: center; padding: 7px 0; border-top: 1px solid var(--line); }
-.td:first-of-type { border-top: 0; }
-.td .thanh { position: relative; height: 8px; background: var(--line); border-radius: 4px; }
-.td .dat { height: 100%; background: var(--accent); border-radius: 4px; max-width: 100%; }
-.td .dat.du { background: var(--green); }
-.td .moc { position: absolute; top: -3px; bottom: -3px; width: 1px; background: var(--hint); }
-.td .so { text-align: right; font-variant-numeric: tabular-nums; }
-.td .so.cam { color: var(--amber); }
-/* Lọc */
-.loc { display: flex; gap: 8px; flex-wrap: wrap; }
-.loc button { height: 32px; padding: 0 12px; font: inherit; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--card); color: var(--text); cursor: pointer; }
-.loc button.on { background: var(--accent-soft); border-color: var(--accent); color: var(--accent); }
-/* Đề xuất */
-ol.de-xuat { margin: 0; padding-left: 20px; } ol.de-xuat li { margin-bottom: 10px; } ol.de-xuat li:last-child { margin-bottom: 0; }
-ol.de-xuat .hd { font-weight: 500; }
+td.noi { color: var(--accent); font-weight: 600; }
+/* Đề xuất dạng thẻ */
+.muc-tieu { background: var(--accent-soft); border: 1px solid var(--accent-line); border-radius: var(--radius); padding: 12px 16px; font-size: 14px; margin-top: 8px; }
+.muc-tieu b { font-weight: 600; }
+.dx { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; margin-top: 12px; }
+.dx > div { border: 1px solid var(--border); border-radius: var(--radius); padding: 14px 16px; }
+.dx .so-dx { display: inline-flex; width: 26px; height: 26px; border-radius: 50%; background: var(--accent); color: #fff; align-items: center; justify-content: center; font-weight: 600; font-size: 13px; }
+.dx .hd { font-weight: 600; font-size: 14px; margin: 8px 0 4px; line-height: 1.35; }
+.dx .nd { color: #374151; }
+.dx .chi { margin-top: 8px; font-size: 12px; color: var(--muted); }
 .nguon { color: var(--muted); font-size: 12px; margin: 0; }
-@media (max-width: 900px) { .luoi-62, .luoi-23, .luoi-3 { grid-template-columns: 1fr; } }
+@media (max-width: 1000px) { .hero-so { grid-template-columns: repeat(3, minmax(0, 1fr)); } .luoi-62, .luoi-2 { grid-template-columns: 1fr; } .dx { grid-template-columns: 1fr 1fr; } }
 @media (max-width: 640px) {
-  .topbar-in { font-size: 16px; padding: 0 16px; } .wrap { padding: 12px 16px 32px; }
-  .kpis { grid-template-columns: 1fr 1fr; } .card, .nhan-dinh { padding: 14px 16px; }
-  .bd-cot .chong { max-width: 20px; } .td { grid-template-columns: 72px minmax(0, 1fr) 96px; }
+  .hero-in { padding: 20px 16px 22px; } .hero h1 { font-size: 21px; } .hero .dan { font-size: 13px; }
+  .hero-so { grid-template-columns: 1fr 1fr; gap: 8px; } .hero-so .gt { font-size: 24px; } .hero-so > div { padding: 10px 12px; }
+  .wrap { padding: 14px 12px 32px; } .card { padding: 14px; }
+  .tn { grid-template-columns: 96px minmax(0, 1fr) 76px; gap: 8px; } .ct { grid-template-columns: 88px minmax(0, 1fr) 48px; }
+  .dx { grid-template-columns: 1fr; } .o-so .gt { font-size: 17px; } .bd-cot .cot { max-width: 18px; } .bd-cot .v { font-size: 10px; }
 }
-/* ===== Hết khối chung ===== */
 </style>
 </head>
 <body>
-<div class="topbar"><div class="topbar-in">Accent tháng 12/2026: hiện trạng và giải pháp</div></div>
-<div class="wrap">
-  <p class="pham-vi">Chính sách, chỉ tiêu, khuyến mãi đối thủ cập nhật đến 04/12/2026; dữ liệu bán hàng, CRM đến 02/12/2026. Lợi nhuận là số tạm tính, đã gồm VAT; tiền tính bằng triệu đồng.</p>
 
-  <div class="kpis">
-    <div class="kpi"><div class="nhan">Chỉ tiêu HTV tháng 12</div><div class="so">11 xe</div><div class="phu">NT 5, ĐL 3, PY 3</div></div>
-    <div class="kpi"><div class="nhan">Xe Accent đang tồn</div><div class="so">6 xe</div><div class="phu">còn thiếu 5 xe so với chỉ tiêu</div></div>
-    <div class="kpi"><div class="nhan">Xe ký trong 90 ngày</div><div class="so do">2 xe</div><div class="phu">cả 2 xe ở Phú Yên</div></div>
-    <div class="kpi"><div class="nhan">Hỗ trợ HTV mỗi xe</div><div class="so">40 tr</div><div class="phu"><span class="tang">▲30</span> so với tháng 11; xe tồn thực nhận 25–40 tr</div></div>
+<div class="hero"><div class="hero-in">
+  <div class="nhom">Hyundai Tín Thanh · Accent · tháng 12/2026</div>
+  <h1>HTV hỗ trợ Accent gấp 4 lần và dùng chỉ tiêu Accent cùng tổng chỉ tiêu tháng 12 để phân bổ Palisade, trong khi Accent đứng thứ 4 phân khúc và gần như không bán được từ tháng 9</h1>
+  <p class="dan">Đề xuất: dùng phần hỗ trợ tăng thêm để đưa ưu đãi lên mức tương đương 100% lệ phí trước bạ, ngang Toyota và Mazda, rồi quảng bá giá lăn bánh ở cả 3 chi nhánh.</p>
+  <div class="hero-so">
+    <div><div class="gt">40<small>tr/xe</small></div><div class="nh">Hỗ trợ HTV tháng 12 (tháng 6–11: 10 tr)</div></div>
+    <div><div class="gt">11<small>xe</small></div><div class="nh">Chỉ tiêu tháng 12; đang tồn 6 xe</div></div>
+    <div><div class="gt">9,4<small>%</small></div><div class="nh">Thị phần Accent (mọi đại lý) sedan hạng B trong vùng, theo đăng kiểm T5–T10</div></div>
+    <div><div class="gt canh">2<small>xe</small></div><div class="nh">Ký trong 90 ngày gần nhất</div></div>
+    <div><div class="gt tot">+30<small>tr/xe</small></div><div class="nh">Lợi nhuận tăng thêm mỗi xe tồn so với tháng 11</div></div>
+  </div>
+</div></div>
+
+<div class="wrap">
+  <p class="pham-vi">Thị phần theo số liệu đăng kiểm tháng 5–10/2026 của 4 tỉnh cũ Khánh Hòa, Ninh Thuận, Phú Yên, Lâm Đồng. Bán hàng, CRM đến 02/12/2026; chính sách, chỉ tiêu, giá đối thủ đến 04/12/2026. Tiền tính bằng triệu đồng; lợi nhuận tạm tính, đã gồm VAT.</p>
+
+  <div class="luoi-62">
+    <div class="card">
+      <h2 class="card-title">1. Thị phần sedan hạng B trong vùng <span class="tag">Đăng kiểm T5–T10</span></h2>
+      <p class="ket-luan">Mazda2 và City chiếm <b>2/3 phân khúc</b>; Accent đứng thứ 4 với 38 xe, khoảng 6 xe/tháng.</p>
+      <div class="tn"><span class="ten">Mazda2</span><div class="ray"><div class="thanh" style="width:100%"></div></div><span class="gt">151<small>37,3%</small></span></div>
+      <div class="tn"><span class="ten">Honda City</span><div class="ray"><div class="thanh" style="width:81%"></div></div><span class="gt">123<small>30,4%</small></span></div>
+      <div class="tn"><span class="ten">Toyota Vios</span><div class="ray"><div class="thanh" style="width:45%"></div></div><span class="gt">68<small>16,8%</small></span></div>
+      <div class="tn ta"><span class="ten">Hyundai Accent</span><div class="ray"><div class="thanh" style="width:25%"></div></div><span class="gt">38<small>9,4%</small></span></div>
+      <div class="tn"><span class="ten">Kia Soluto</span><div class="ray"><div class="thanh" style="width:11%"></div></div><span class="gt">16<small>4,0%</small></span></div>
+      <div class="tn"><span class="ten">Skoda Slavia</span><div class="ray"><div class="thanh" style="width:6%"></div></div><span class="gt">9<small>2,2%</small></span></div>
+      <p class="chu-thich">Tổng 405 xe trong 6 tháng, khoảng 68 xe/tháng. Riêng xe Tín Thanh bán: 30 xe, 7,4%. Đăng kiểm chậm hơn ngày ký 1–7 tuần, nên số này chưa thấy đợt sụt tháng 10–11. Tháng 6 xếp tỉnh theo đầu biển số (ước tính, có thể lệch khoảng 10 xe; tính lại theo địa chỉ thì Accent 9,3%, thứ hạng không đổi). Toàn quốc tháng 6: Accent 10,2% (176/1.731 xe).</p>
+    </div>
+    <div class="card">
+      <h2 class="card-title">2. Thị phần Accent theo tháng <span class="tag">Trong vùng</span></h2>
+      <p class="ket-luan">Tháng 9 Accent tụt còn <b>4,6%</b>, đúng tháng cả phân khúc cao nhất trong 6 tháng.</p>
+      <div class="bd-cot">
+        <div class="c"><span class="v">11,1%</span><div class="cot" style="height:80%"></div></div>
+        <div class="c"><span class="v">8,1%</span><div class="cot" style="height:58%"></div></div>
+        <div class="c dam"><span class="v">13,9%</span><div class="cot" style="height:100%"></div></div>
+        <div class="c"><span class="v">10,5%</span><div class="cot" style="height:76%"></div></div>
+        <div class="c xau"><span class="v">4,6%</span><div class="cot" style="height:33%"></div></div>
+        <div class="c"><span class="v">8,3%</span><div class="cot" style="height:60%"></div></div>
+      </div>
+      <div class="bd-truc"><span>T5</span><span>T6</span><span>T7</span><span>T8</span><span>T9</span><span>T10</span></div>
+      <div class="o-so">
+        <div><div class="gt">8·5·11</div><div class="nh">Accent đăng kiểm T5–T7</div></div>
+        <div><div class="gt">6·4·4</div><div class="nh">Accent đăng kiểm T8–T10</div></div>
+        <div><div class="gt">87</div><div class="nh">Cả phân khúc tháng 9</div></div>
+      </div>
+    </div>
   </div>
 
   <div class="luoi-62">
     <div class="card">
-      <h2 class="card-title">1. Số xe Accent ký theo tháng <span class="tag">Năm 2026</span></h2>
-      <div class="bd-cot">
-        <div class="c"><span class="v">18</span><div class="chong" style="height:83%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">5</span><div class="chong" style="height:23%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">9</span><div class="chong" style="height:42%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">8</span><div class="chong" style="height:37%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">5</span><div class="chong" style="height:23%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">11</span><div class="chong" style="height:51%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">6</span><div class="chong" style="height:28%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">5</span><div class="chong" style="height:23%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">1</span><div class="chong" style="height:5%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">1</span><div class="chong" style="height:5%;background:var(--accent)"></div></div>
-        <div class="c"><span class="v">0</span><div class="chong" style="height:0"></div></div>
-        <div class="c do-dang"><span class="v">0</span><div class="chong" style="height:0"></div></div>
+      <h2 class="card-title">3. Giá lăn bánh tại Khánh Hòa theo tầm giá <span class="tag">Ưu đãi tháng 12</span></h2>
+      <p class="ket-luan">Giả định Toyota, Honda lặp lại khuyến mãi tháng 11: Accent <b>ngang Vios, thấp hơn City 28–37 triệu</b>. Mazda2 rẻ hơn hẳn (khoảng 95 triệu) nên không đấu giá với Mazda2.</p>
+      <div class="nhom-tn"><div class="nn">Tầm 490 triệu: số tự động bản thấp</div>
+        <div class="tn"><span class="ten">Mazda2 1.5AT<small>chào từ 394, 100% TB</small></span><div class="ray"><div class="thanh" style="width:66%"></div></div><span class="gt">397</span></div>
+        <div class="tn"><span class="ten">Vios E CVT<small>nếu 100% TB như T11</small></span><div class="ray"><div class="thanh" style="width:82%"></div></div><span class="gt">491<small>(540)</small></span></div>
+        <div class="tn ta"><span class="ten">Accent AT<small>đề xuất 100% TB</small></span><div class="ray"><div class="thanh" style="width:82%"></div></div><span class="gt">492</span></div>
+        <div class="tn cu"><span class="ten">Accent AT<small>mức duyệt 14/11</small></span><div class="ray"><div class="thanh" style="width:85%"></div></div><span class="gt">511</span></div>
+      </div>
+      <div class="nhom-tn"><div class="nn">Tầm 530–550 triệu: bản trung</div>
+        <div class="tn ta"><span class="ten">Accent Đặc biệt<small>đề xuất 100% TB</small></span><div class="ray"><div class="thanh" style="width:89%"></div></div><span class="gt">532</span></div>
+        <div class="tn"><span class="ten">Vios G CVT<small>nếu 100% TB như T11</small></span><div class="ray"><div class="thanh" style="width:91%"></div></div><span class="gt">548<small>(603)</small></span></div>
+        <div class="tn"><span class="ten">City L<small>nếu 50% TB như T11</small></span><div class="ray"><div class="thanh" style="width:95%"></div></div><span class="gt">569<small>(596)</small></span></div>
+      </div>
+      <div class="nhom-tn"><div class="nn">Tầm 570 triệu: bản cao</div>
+        <div class="tn ta"><span class="ten">Accent Cao cấp<small>đề xuất 100% TB</small></span><div class="ray"><div class="thanh" style="width:95%"></div></div><span class="gt">572</span></div>
+        <div class="tn"><span class="ten">City RS<small>nếu 50% TB như T11</small></span><div class="ray"><div class="thanh" style="width:100%"></div></div><span class="gt">601<small>(629)</small></span></div>
+      </div>
+      <p class="chu-thich">Số trong ngoặc: lăn bánh khi đối thủ chưa có khuyến mãi (Toyota, Honda chưa đăng KM tháng 12, tra 04/12). Lăn bánh = niêm yết − giảm + 10% lệ phí trước bạ (trừ phần hỗ trợ) + 3,4 tr, tạm tính. Niêm yết: Vios 458/488/545, City 539/569, Mazda2 sedan 418–508 (394 là giá đại lý Nha Trang chào). Với Mazda2, nên bán bằng trang bị, độ rộng, bảo hành thay vì giá.</p>
+    </div>
+    <div class="card">
+      <h2 class="card-title">4. Khách chọn phiên bản nào <span class="tag">Đăng kiểm T5–T10</span></h2>
+      <p class="ket-luan">Khách City <b>chủ yếu chọn bản cao</b> (89% là RS); khách Accent và Vios nghiêng về bản thấp.</p>
+      <div class="bang-cuon"><table>
+        <thead><tr><th class="stt">STT</th><th>Model</th><th>Phiên bản bán nhiều</th><th class="r">Tỷ lệ</th></tr></thead>
+        <tbody>
+          <tr><td class="stt">1</td><td>City</td><td>RS</td><td class="r">89%</td></tr>
+          <tr><td class="stt">2</td><td>Vios</td><td>E CVT (488), G CVT (545)</td><td class="r">47%, 38%</td></tr>
+          <tr><td class="stt">3</td><td>Accent</td><td>AT (489), Đặc biệt (529)</td><td class="r">47%, 32%</td></tr>
+          <tr><td class="stt">4</td><td>Soluto</td><td>1.4 MT</td><td class="r">100%</td></tr>
+        </tbody>
+      </table></div>
+      <h2 class="card-title" style="margin-top:18px">5. Ưu đãi đối thủ hiện có <span class="tag">Khánh Hòa, 04/12</span></h2>
+      <div class="bang-cuon"><table>
+        <thead><tr><th class="stt">STT</th><th>Model</th><th>Ưu đãi</th></tr></thead>
+        <tbody>
+          <tr><td class="stt">1</td><td>Mazda2</td><td>100% phí trước bạ và quà, đến 31/12</td></tr>
+          <tr><td class="stt">2</td><td>City</td><td>Chưa có tháng 12; tháng 11: 50% trước bạ, lãi 0% 12 tháng</td></tr>
+          <tr><td class="stt">3</td><td>Vios</td><td>Chưa có tháng 12; tháng 11: 100% trước bạ hoặc gói lãi suất</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+  </div>
+
+  <div class="luoi-2">
+    <div class="card">
+      <h2 class="card-title">6. Hỗ trợ HTV cho Accent 2026 theo tháng <span class="tag">Nam Trung Bộ</span></h2>
+      <p class="ket-luan">Tháng 12 là mức cao nhất năm, <b>gấp 4 lần</b> tháng 6–11.</p>
+      <div class="bd-cot" style="height:150px">
+        <div class="c"><span class="v">10</span><div class="cot" style="height:25%"></div></div>
+        <div class="c"><span class="v">15</span><div class="cot" style="height:37%"></div></div>
+        <div class="c"><span class="v">15</span><div class="cot" style="height:37%"></div></div>
+        <div class="c"><span class="v">15</span><div class="cot" style="height:37%"></div></div>
+        <div class="c"><span class="v">15</span><div class="cot" style="height:37%"></div></div>
+        <div class="c"><span class="v">10</span><div class="cot" style="height:25%"></div></div>
+        <div class="c"><span class="v">10</span><div class="cot" style="height:25%"></div></div>
+        <div class="c"><span class="v">10</span><div class="cot" style="height:25%"></div></div>
+        <div class="c"><span class="v">10</span><div class="cot" style="height:25%"></div></div>
+        <div class="c"><span class="v">10</span><div class="cot" style="height:25%"></div></div>
+        <div class="c"><span class="v">10</span><div class="cot" style="height:25%"></div></div>
+        <div class="c dam"><span class="v">40</span><div class="cot" style="height:100%"></div></div>
       </div>
       <div class="bd-truc"><span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>T8</span><span>T9</span><span>T10</span><span>T11</span><span>T12</span></div>
-      <p class="chu-thich">Tính theo ngày ký hợp đồng (đặt cọc), 5 kho bán lẻ; tháng 12 tính đến 02/12. Hai xe ký tháng 9–10 đều ở Phú Yên.</p>
+      <p class="chu-thich">Mức cao nhất trong các phiên bản, triệu/xe (tháng 12 theo CV 165/2026). Xe tồn thực nhận 40 tr trừ phần đã giảm vào giá buôn, tức 25–40 tr. Điều kiện: báo bán lẻ DMS và xuất hóa đơn trong tháng, nhập hợp đồng lên CRM HTV trong ngày ký; HTV có thể dừng chương trình sớm.</p>
     </div>
-    <div class="nhan-dinh">
-      <h2 class="card-title">Nhận định</h2>
-      <p>Tháng 12, HTV nâng hỗ trợ Accent lên 40 triệu/xe, gấp 4 lần mức 10 triệu của tháng 6–11, và dùng kết quả bán Accent làm cơ sở phân bổ Palisade Hybrid.</p>
-      <p>Từ tháng 9, Accent gần như không có hợp đồng mới: 2 xe trong 90 ngày, tháng 11 không có khách Accent mới trên CRM.</p>
-      <p>Với hỗ trợ tháng 12, mỗi xe tồn có thêm khoảng 30 triệu lợi nhuận so với tháng 11. Đề xuất dùng phần này để tăng ưu đãi lên mức tương đương 100% lệ phí trước bạ và quảng bá ở cả 3 chi nhánh.</p>
+    <div class="card">
+      <h2 class="card-title">7. Số xe Accent ký theo tháng <span class="tag">Tín Thanh 2026</span></h2>
+      <p class="ket-luan">Từ tháng 9 chỉ còn <b>1 xe/tháng</b>; tháng 11 không có hợp đồng.</p>
+      <div class="bd-cot dac" style="height:150px">
+        <div class="c"><span class="v">18</span><div class="cot" style="height:100%"></div></div>
+        <div class="c"><span class="v">5</span><div class="cot" style="height:28%"></div></div>
+        <div class="c"><span class="v">9</span><div class="cot" style="height:50%"></div></div>
+        <div class="c"><span class="v">8</span><div class="cot" style="height:44%"></div></div>
+        <div class="c"><span class="v">5</span><div class="cot" style="height:28%"></div></div>
+        <div class="c"><span class="v">11</span><div class="cot" style="height:61%"></div></div>
+        <div class="c"><span class="v">6</span><div class="cot" style="height:33%"></div></div>
+        <div class="c"><span class="v">5</span><div class="cot" style="height:28%"></div></div>
+        <div class="c xau"><span class="v">1</span><div class="cot" style="height:6%"></div></div>
+        <div class="c xau"><span class="v">1</span><div class="cot" style="height:6%"></div></div>
+        <div class="c xau"><span class="v">0</span><div class="cot" style="height:0"></div></div>
+        <div class="c"><span class="v">0</span><div class="cot" style="height:0"></div></div>
+      </div>
+      <div class="bd-truc"><span>T1</span><span>T2</span><span>T3</span><span>T4</span><span>T5</span><span>T6</span><span>T7</span><span>T8</span><span>T9</span><span>T10</span><span>T11</span><span>T12</span></div>
+      <p class="chu-thich">Theo ngày ký hợp đồng, 5 kho bán lẻ; tháng 12 đến 02/12. Khách Accent mới trên CRM: tháng 9 có 13, tháng 10 có 6, tháng 11 không có. Từ tháng 8, quảng cáo riêng Accent chỉ chạy ở Phú Yên.</p>
     </div>
   </div>
 
-  <div class="luoi-62">
+  <div class="luoi-2">
     <div class="card">
-      <h2 class="card-title">2. Chỉ tiêu tháng 12 và xe tồn theo đại lý <span class="tag">Thư HTV 04/12</span></h2>
-      <div class="bang-cuon"><table>
-        <thead><tr><th class="stt">STT</th><th>Đại lý</th><th class="r">Chỉ tiêu</th><th class="r">Xe tồn</th><th class="r">Còn thiếu</th><th>Xe tồn hiện có</th></tr></thead>
-        <tbody>
-          <tr><td class="stt">1</td><td>Nha Trang</td><td class="r">5</td><td class="r">1</td><td class="r">4</td><td>1 Đặc biệt (nhập 09/03)</td></tr>
-          <tr><td class="stt">2</td><td>Đà Lạt (gồm Bảo Lộc)</td><td class="r">3</td><td class="r">3</td><td class="r">0</td><td>2 Cao cấp (nhập 22/01, 27/01), 1 Đặc biệt (nhập 24/04)</td></tr>
-          <tr><td class="stt">3</td><td>Phú Yên</td><td class="r">3</td><td class="r">2</td><td class="r">1</td><td>1 Đặc biệt (nhập 14/09), 1 AT (nhập 19/10)</td></tr>
-          <tr class="tong"><td class="stt"></td><td>Tổng</td><td class="r">11</td><td class="r">6</td><td class="r">5</td><td></td></tr>
-        </tbody>
-      </table></div>
-      <p class="chu-thich">Mức hoàn thành tổng chỉ tiêu và chỉ tiêu Accent tháng 12 là cơ sở phân bổ Palisade Hybrid; lợi nhuận tạm tính Palisade Hybrid tháng 10–12 khoảng 70 tr/xe.</p>
+      <h2 class="card-title">8. Chỉ tiêu tháng 12 so với xe đang tồn <span class="tag">Thư HTV 04/12</span></h2>
+      <p class="ket-luan">Tồn 6 xe, chỉ tiêu 11 xe: <b>còn thiếu 5 xe</b>, chủ yếu ở Nha Trang.</p>
+      <div class="ct"><span>Nha Trang</span><div class="ray"><span class="o ton"></span><span class="o thieu"></span><span class="o thieu"></span><span class="o thieu"></span><span class="o thieu"></span></div><span class="gt">1 / 5</span></div>
+      <div class="ct"><span>Đà Lạt, Bảo Lộc</span><div class="ray"><span class="o ton"></span><span class="o ton"></span><span class="o ton"></span></div><span class="gt">3 / 3</span></div>
+      <div class="ct"><span>Phú Yên</span><div class="ray"><span class="o ton"></span><span class="o ton"></span><span class="o thieu"></span></div><span class="gt">2 / 3</span></div>
+      <div class="chu-giai"><span><i style="background:var(--accent)"></i>Xe đang tồn</span><span><i style="background:var(--red-bg);border:1px dashed #e08b8b"></i>Còn thiếu so với chỉ tiêu</span></div>
+      <p class="chu-thich">Xe tồn: NT 1 Đặc biệt; ĐL, BL 2 Cao cấp, 1 Đặc biệt; PY 1 Đặc biệt, 1 AT. Hai xe Cao cấp đã tồn khoảng 310 ngày. Mức hoàn thành là cơ sở phân bổ Palisade Hybrid (lợi nhuận tạm tính khoảng 70 tr/xe).</p>
     </div>
     <div class="card">
-      <h2 class="card-title">3. Hỗ trợ HTV cho Accent 2026 <span class="tag">Nam Trung Bộ</span></h2>
+      <h2 class="card-title">9. Lợi nhuận mỗi xe tồn theo mức ưu đãi <span class="tag">Tháng 12</span></h2>
+      <p class="ket-luan">Ưu đãi 100% trước bạ vẫn còn <b>10–14 tr lợi nhuận mỗi xe</b>.</p>
       <div class="bang-cuon"><table>
-        <thead><tr><th class="stt">STT</th><th>Thời gian</th><th class="r">Mức mỗi xe</th></tr></thead>
+        <thead><tr><th class="stt">STT</th><th>Phiên bản (kho)</th><th class="r">Tại niêm yết</th><th class="r">Mức duyệt 14/11</th><th class="r">100% trước bạ</th></tr></thead>
         <tbody>
-          <tr><td class="stt">1</td><td>Tháng 1–5/2026</td><td class="r">8–15 tr</td></tr>
-          <tr><td class="stt">2</td><td>Tháng 6–11/2026</td><td class="r">10 tr</td></tr>
-          <tr class="chu-y"><td class="stt">3</td><td>Tháng 12/2026 (CV 165)</td><td class="r">40 tr</td></tr>
+          <tr><td class="stt">1</td><td>Cao cấp 569 (BL, ĐL)</td><td class="r">67,0</td><td class="r">32,0</td><td class="r noi">10,1</td></tr>
+          <tr><td class="stt">2</td><td>Đặc biệt 529 (NT, ĐL)</td><td class="r">65,2</td><td class="r">30,2</td><td class="r noi">12,3</td></tr>
+          <tr><td class="stt">3</td><td>Đặc biệt 529 (PY)</td><td class="r">65,2</td><td class="r">30,2</td><td class="r noi">12,3</td></tr>
+          <tr><td class="stt">4</td><td>AT 489 (PY)</td><td class="r">63,3</td><td class="r">33,3</td><td class="r noi">14,4</td></tr>
         </tbody>
       </table></div>
-      <p class="chu-thich">Xe tồn: thưởng 40 tr trừ phần đã giảm vào giá buôn lúc xuất xe. Xe đặt mới giảm thẳng 40 tr giá buôn nếu ra lệnh xuất trước 31/12. Điều kiện: báo bán lẻ DMS và xuất hóa đơn trong tháng, nhập hợp đồng lên CRM HTV trong ngày ký, đúng quy định GPS, tồn kho; sai thì HTV không chi hoặc thu hồi. HTV có thể dừng chương trình sớm. Bảo hành 8 năm chỉ cho xe 2025, không áp dụng cho các xe đang tồn.</p>
+      <p class="chu-thich">LN = giá bán − giá vốn + hỗ trợ HTV thực nhận; chưa trừ quà, thưởng TVBH, lãi vốn tồn kho. Mức duyệt 14/11: giảm 35 tr (Cao cấp, Đặc biệt), 30 tr (AT). 100% trước bạ: giảm 56,9 / 52,9 / 48,9 tr. Xe đặt mới tháng 12 có lợi nhuận gộp tương đương.</p>
     </div>
-  </div>
-
-  <div class="luoi-62">
-    <div class="card">
-      <h2 class="card-title">4. Giá lăn bánh so với đối thủ <span class="tag">Khánh Hòa, tra 04/12</span></h2>
-      <div class="bang-cuon"><table>
-        <thead><tr><th class="stt">STT</th><th>Xe</th><th class="r">Niêm yết</th><th>Ưu đãi tháng 12</th><th class="r">Lăn bánh</th></tr></thead>
-        <tbody>
-          <tr><td class="stt">1</td><td>Mazda2 Sedan (giá từ)</td><td class="r">394</td><td>100% phí trước bạ, quà tặng</td><td class="r">397</td></tr>
-          <tr class="chu-y"><td class="stt">2</td><td>Accent 1.5 AT, đề xuất mới</td><td class="r">489</td><td>Tương đương 100% lệ phí trước bạ (49 tr)</td><td class="r">492</td></tr>
-          <tr><td class="stt">3</td><td>Toyota Vios 1.5E MT</td><td class="r">458</td><td>Chưa thấy ưu đãi tháng 12</td><td class="r">507</td></tr>
-          <tr><td class="stt">4</td><td>Accent 1.5 AT, mức đã duyệt 14/11</td><td class="r">489</td><td>Giảm 30 tr</td><td class="r">511</td></tr>
-          <tr><td class="stt">5</td><td>Honda City L</td><td class="r">539</td><td>Chưa thấy ưu đãi tháng 12 (tháng 11: 50% trước bạ)</td><td class="r">596</td></tr>
-        </tbody>
-      </table></div>
-      <p class="chu-thich">Lăn bánh = niêm yết − giảm trực tiếp + 10% lệ phí trước bạ tính trên niêm yết, trừ phần hỗ trợ trước bạ + 3,4 tr, tạm tính. Toyota, Honda thường ra ưu đãi tháng 12 muộn hơn, cần xem lại giữa tháng; Mazda, Mitsubishi và một số TVBH Honda đang quảng bá "100% trước bạ".</p>
-    </div>
-    <div class="card">
-      <h2 class="card-title">5. Khách quan tâm và quảng cáo <span class="tag">Tháng 9–11</span></h2>
-      <div class="bang-cuon"><table>
-        <thead><tr><th class="stt">STT</th><th>Chỉ số</th><th class="r">T9</th><th class="r">T10</th><th class="r">T11</th></tr></thead>
-        <tbody>
-          <tr><td class="stt">1</td><td>Khách Accent mới trên CRM</td><td class="r">13</td><td class="r">6</td><td class="r">0</td></tr>
-          <tr><td class="stt">2</td><td>Chi phí quảng cáo Accent, PY</td><td class="r">1,2 tr</td><td class="r">3,1 tr</td><td class="r">1,8 tr</td></tr>
-          <tr><td class="stt">3</td><td>Khách nhắn tin từ quảng cáo, PY</td><td class="r">24</td><td class="r">54</td><td class="r">41</td></tr>
-        </tbody>
-      </table></div>
-      <p class="chu-thich">Từ tháng 8, quảng cáo Facebook riêng cho Accent chỉ chạy ở Phú Yên; Nha Trang chạy đến 14/07. CRM dùng từ cuối tháng 9/2026; tháng 11 có 281 khách mới (mọi model).</p>
-    </div>
-  </div>
-
-  <div class="card">
-    <h2 class="card-title">6. Lợi nhuận mỗi xe tồn <span class="tag">Tháng 12</span></h2>
-    <div class="bang-cuon"><table>
-      <thead><tr><th class="stt">STT</th><th>Phiên bản (kho)</th><th class="r">Niêm yết</th><th class="r">Giá vốn</th><th class="r">HTV T11 → T12</th><th class="r">LN tại niêm yết</th><th class="r">LN mức đã duyệt</th><th class="r">LN ưu đãi 100% trước bạ</th></tr></thead>
-      <tbody>
-        <tr><td class="stt">1</td><td>Cao cấp (BL, ĐL)</td><td class="r">569</td><td class="r">542,0</td><td class="r">10 → 40</td><td class="r">67,0</td><td class="r">32,0</td><td class="r">10,1</td></tr>
-        <tr><td class="stt">2</td><td>Đặc biệt (NT, ĐL)</td><td class="r">529</td><td class="r">488,8</td><td class="r">−5 → 25</td><td class="r">65,2</td><td class="r">30,2</td><td class="r">12,3</td></tr>
-        <tr><td class="stt">3</td><td>Đặc biệt (PY)</td><td class="r">529</td><td class="r">493,8</td><td class="r">0 → 30</td><td class="r">65,2</td><td class="r">30,2</td><td class="r">12,3</td></tr>
-        <tr><td class="stt">4</td><td>AT (PY)</td><td class="r">489</td><td class="r">455,7</td><td class="r">0 → 30</td><td class="r">63,3</td><td class="r">33,3</td><td class="r">14,4</td></tr>
-      </tbody>
-    </table></div>
-    <p class="chu-thich">LN = giá bán − giá vốn + hỗ trợ HTV thực nhận, chưa trừ quà tặng, thưởng TVBH, lãi vốn tồn kho. Mức đã duyệt 14/11: giảm 35 tr (Cao cấp, Đặc biệt), 30 tr (AT); ưu đãi 100% trước bạ: giảm 56,9 / 52,9 / 48,9 tr. Xe đặt mới trong tháng 12 có lợi nhuận gộp tương đương.</p>
   </div>
 
   <div class="card">
     <h2 class="card-title">Đề xuất giải pháp</h2>
-    <p>Mục tiêu chắc chắn là bán hết 6 xe tồn trong tháng 12; 5 xe còn lại để đủ chỉ tiêu là phần cố gắng. Phân bổ Palisade dựa trên mức độ hoàn thành, nên đạt một phần vẫn có giá trị.</p>
-    <ol class="de-xuat">
-      <li><span class="hd">Ưu đãi tương đương 100% lệ phí trước bạ cho Accent tháng 12.</span> Lăn bánh Accent AT khoảng 492 tr, ngang hoặc thấp hơn Vios số sàn; mỗi xe vẫn còn khoảng 10–14 tr lợi nhuận trước quà và thưởng. Từ 14/11 đến nay chưa có hợp đồng Accent mới; cần xác nhận mức 14/11 đã đến TVBH và khách chưa.</li>
-      <li><span class="hd">Thưởng thêm cho TVBH bán Accent trong tháng 12</span>, khoảng 3 tr/xe, lấy từ phần hỗ trợ HTV tăng thêm. Đây là điểm thay đổi so với chương trình 14/11 (không có thưởng công ty chi); sau thưởng mỗi xe còn khoảng 7–11 tr, chưa trừ quà.</li>
-      <li><span class="hd">Liên hệ lại khoảng 12 khách Accent còn mở trên CRM</span> (tháng 9–10, trong đó 9 khách đã nhận báo giá) với ưu đãi mới.</li>
-      <li><span class="hd">Quảng cáo Accent ở cả 3 chi nhánh</span>, khoảng 3–5 tr mỗi chi nhánh trong tháng 12, ưu tiên Nha Trang (chỉ tiêu 5, nguồn khách Accent hiện ít). Nội dung nêu rõ giá lăn bánh và ưu đãi trước bạ; cùng lúc rà khâu chuyển khách nhắn tin từ quảng cáo vào CRM và chăm sóc.</li>
-      <li><span class="hd">Đặt thêm xe khi đã có khách cọc</span> (tối đa 5 xe: Nha Trang 4, Phú Yên 1). Accent 2026 gần đây về kho sau 6–11 ngày kể từ khi HTV xác nhận đơn, nên cọc trước khoảng 15/12 vẫn kịp xuất hóa đơn trong tháng. Không đặt trước khi chưa có khách: xe đặt tháng 12 đã được giảm 40 tr giá buôn, bán sang tháng sau có thể bị HTV thu hồi phần chênh (khoảng 30 tr/xe nếu mức thưởng trở về 10 tr).</li>
-      <li><span class="hd">Theo dõi hằng tuần</span> số hợp đồng và số xe đã xuất hóa đơn của từng chi nhánh, giám đốc chi nhánh báo cáo, mục tiêu ký xong trước khoảng 20/12.</li>
-    </ol>
-    <p class="chu-thich">Lợi nhuận chưa trừ lãi vốn tồn kho (xe Cao cấp đã tồn khoảng 310 ngày); thưởng HTV về khoảng tháng 01/2027.</p>
+    <div class="muc-tieu">Mục tiêu tối thiểu: <b>bán hết 6 xe tồn</b>, tức trở lại nhịp tháng 1–8; <b>thêm 5 xe để đủ 11</b> là phần cố gắng. Khó nhất là Nha Trang: chỉ tiêu 5, trong khi 6 tháng qua bán khoảng 1–2 xe/tháng. Phân bổ Palisade dựa trên mức độ hoàn thành, nên đạt một phần vẫn có giá trị.</div>
+    <div class="dx">
+      <div><span class="so-dx">1</span><div class="hd">Ưu đãi tương đương 100% lệ phí trước bạ</div><div class="nd">Ngang Toyota, Mazda; cao hơn mức Honda tháng 11 (50%). Lăn bánh Accent AT 492 tr, Cao cấp 572 tr. Mỗi xe còn 10–14 tr lợi nhuận.</div><div class="chi">Từ 14/11 chưa có hợp đồng mới; cần xác nhận mức 14/11 đã đến TVBH và khách chưa. Người làm: BGĐ duyệt mức.</div></div>
+      <div><span class="so-dx">2</span><div class="hd">Bộ so sánh cho TVBH tư vấn</div><div class="nd">Bảng lăn bánh Accent so với Vios, City theo từng tầm giá, cập nhật theo báo cáo KM đối thủ hằng ngày. Quảng cáo chỉ ghi "lăn bánh từ 492 triệu", không so sánh trực tiếp tên đối thủ.</div><div class="chi">Luật Quảng cáo hạn chế so sánh trực tiếp; cần hỏi lại pháp chế. Người làm: Trợ lý TGĐ, phòng kinh doanh.</div></div>
+      <div><span class="so-dx">3</span><div class="hd">Quảng cáo Accent ở cả 3 chi nhánh</div><div class="nd">Khoảng 3–5 tr mỗi chi nhánh trong tháng 12, ưu tiên Nha Trang (chỉ tiêu 5, ít nguồn khách). Rà khâu chuyển khách nhắn tin vào CRM.</div><div class="chi">Người làm: marketing từng chi nhánh.</div></div>
+      <div><span class="so-dx">4</span><div class="hd">Thưởng thêm TVBH 3 tr/xe Accent</div><div class="nd">Lấy từ phần hỗ trợ HTV tăng thêm; sau thưởng mỗi xe còn khoảng 7–11 tr. Đây là điểm thay đổi so với chương trình 14/11.</div><div class="chi">Người làm: BGĐ duyệt.</div></div>
+      <div><span class="so-dx">5</span><div class="hd">Gọi lại khoảng 12 khách Accent còn mở</div><div class="nd">Khách tháng 9–10 trên CRM, trong đó 9 khách đã nhận báo giá, với ưu đãi mới.</div><div class="chi">Người làm: trưởng phòng kinh doanh chi nhánh.</div></div>
+      <div><span class="so-dx">6</span><div class="hd">Có khách cọc mới đặt thêm xe</div><div class="nd">Tối đa 5 xe (NT 4, PY 1). Xe về kho sau 6–11 ngày, cọc trước khoảng 15/12 vẫn kịp. Xe đặt mà không bán trong tháng có thể bị HTV thu hồi khoảng 30 tr/xe.</div><div class="chi">Theo dõi hằng tuần (Trợ lý TGĐ tổng hợp), mục tiêu ký xong trước khoảng 20/12.</div></div>
+    </div>
   </div>
 
-  <p class="nguon">Nguồn: CV 165/2026/CV-HTV; thư HTV giao chỉ tiêu Accent 04/12/2026; dữ liệu bán hàng, CRM, quảng cáo Facebook trên hệ thống báo cáo BH; báo cáo khuyến mãi đối thủ ngày 04/12/2026. Lập ngày 04/12/2026.</p>
+  <p class="nguon">Nguồn: số liệu đăng kiểm T5–T10/2026; CV 165/2026/CV-HTV và thư giao chỉ tiêu Accent 04/12/2026; dữ liệu bán hàng, CRM, quảng cáo trên hệ thống báo cáo BH; báo cáo khuyến mãi đối thủ 04/12/2026; giá niêm yết đối thủ theo báo VTC News, Báo Lâm Đồng (tháng 8–11/2026). Lập ngày 04/12/2026.</p>
 </div>
 </body>
 </html>
